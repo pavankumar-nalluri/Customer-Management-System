@@ -13,7 +13,7 @@ public class CustomerApp {
             con = DriverManager.getConnection("jdbc:mysql://localhost:3306/jfs_30", "root", "root");
 
             while (true) {
-                System.out.println("\n===== CUSTOMER MENU =====");
+                System.out.println("===== CUSTOMER MENU =====");
                 System.out.println("1. Insert Customer");
                 System.out.println("2. Update Customer Email");
                 System.out.println("3. Delete Customer");
